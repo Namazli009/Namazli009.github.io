@@ -1,41 +1,49 @@
-:root{--bg:#f3f5f8;--ink:#14213d;--muted:#55607a;--card:#fff;--line:#d5dbe6;--ok:#1f8a4c;--gold:#c9961a;--silver:#8591a5;--link:#2455d6}
-@media (prefers-color-scheme:dark){:root{--bg:#0e1424;--ink:#e8ecf5;--muted:#9aa6c0;--card:#172038;--line:#2b3656;--ok:#4cc27f;--gold:#e5b53c;--silver:#aab4c7;--link:#8fb0ff}}
+:root{--bg:#f6f4ff;--ink:#1b1340;--muted:#52497a;--card:#fff;--purple:#6b4eff;--orange:#ff8a3d;--teal:#19c3a6;--yellow:#ffd23f;--pink:#ff6fa8}
+@media (prefers-color-scheme:dark){:root{--bg:#150f33;--ink:#f1eeff;--muted:#b7aee6;--card:#221a4d;--purple:#9a86ff}}
 *{box-sizing:border-box}
-body{margin:0;font:17px/1.65 "Atkinson Hyperlegible",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
-a{color:var(--link)}
-:focus-visible{outline:3px solid var(--link);outline-offset:2px}
-h1,h2,h3{font-family:"Fraunces",Georgia,serif;line-height:1.2;margin:0 0 .5em}
-h1{font-size:clamp(2.2rem,6vw,3.6rem)}
-.wrap{max-width:900px;margin:0 auto;padding:0 20px}
-header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
-header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
-.brand{font-weight:700;text-decoration:none;color:var(--ink)}
-nav a{margin-right:16px;text-decoration:none;color:var(--muted);padding:4px 0}
-nav a:last-child{margin-right:0}
-nav a[aria-current=page]{color:var(--ink);border-bottom:2px solid var(--ok)}
-main{padding:48px 0 64px}
-.hero{display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:center}
-.hero img{width:200px;height:200px;border-radius:50%;object-fit:cover;border:4px solid var(--line)}
-.lead{font-size:1.2rem;color:var(--muted)}
-.btn{display:inline-block;padding:10px 18px;border-radius:6px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;margin:6px 8px 0 0}
-.btn.alt{background:none;color:var(--ink);border:2px solid var(--ink)}
-.medals{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 0;padding:0;list-style:none}
-.medals li{border:2px solid var(--line);border-radius:8px;padding:8px 14px;background:var(--card)}
-.medals .gold{border-color:var(--gold)}.medals .silver{border-color:var(--silver)}
-.project{display:grid;grid-template-columns:260px 1fr;gap:24px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin-bottom:22px}
-.project img{width:100%;border-radius:6px;aspect-ratio:16/9;object-fit:cover;display:block}
-.tags{color:var(--muted);font-size:.9rem}
-.quest{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin:24px 0}
-.bar{height:14px;background:var(--line);border-radius:7px;overflow:hidden}
-.bar>div{height:100%;width:0;background:var(--ok);transition:width .4s}
-.levels{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
-.levels li{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--line);border-radius:8px;padding:10px 14px}
-.levels li.done{border-color:var(--ok)}
-.levels small{display:block;color:var(--muted)}
-.levels button{font:inherit;font-weight:700;padding:6px 14px;border-radius:6px;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer;white-space:nowrap}
-.levels li.done button{border-color:var(--ok);color:var(--ok);cursor:default}
-.verdict{font-weight:700;min-height:1.6em}
-footer.site{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.95rem}
+body{margin:0;font:17px/1.7 "Atkinson Hyperlegible",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:var(--purple);font-weight:700}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(2.4rem,7vw,4.4rem)}h2{font-size:clamp(1.6rem,4vw,2.3rem)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header.site{background:var(--card);border-bottom:3px solid var(--ink);position:sticky;top:0;z-index:5}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.brand{font:800 1.25rem "Bricolage Grotesque",sans-serif;color:var(--ink);text-decoration:none}
+nav{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+nav a{text-decoration:none;color:var(--ink);padding:4px 12px;border-radius:99px;font-weight:700}
+nav a:hover{background:var(--yellow);color:#1b1340}
+nav a[aria-current=page]{background:var(--ink);color:var(--bg)}
+main{padding:48px 0 70px}
+section{margin-bottom:56px}
+.box{background:var(--card);border:3px solid var(--ink);border-radius:16px;box-shadow:6px 6px 0 var(--ink);padding:22px}
+.hero{display:grid;grid-template-columns:240px 1fr;gap:36px;align-items:center}
+.hero img{width:240px;height:240px;border-radius:24px;object-fit:cover;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--orange);transform:rotate(-3deg)}
+.lead{font-size:1.25rem;color:var(--muted)}
+.btn{display:inline-block;padding:10px 20px;border-radius:12px;border:3px solid var(--ink);background:var(--yellow);color:#1b1340;text-decoration:none;font-weight:800;box-shadow:4px 4px 0 var(--ink);margin:8px 10px 0 0;transition:transform .1s,box-shadow .1s}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.alt{background:var(--card);color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px}
+.stat{text-align:center}.stat b{display:block;font:800 2.6rem "Bricolage Grotesque",sans-serif;line-height:1}
+.c1{background:var(--yellow);color:#1b1340}.c2{background:var(--teal);color:#0b2a24}.c3{background:var(--pink);color:#3a0720}.c4{background:var(--orange);color:#2e1200}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.grid3 a.box{text-decoration:none;color:var(--ink);display:block}
+.grid3 a.box:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--ink)}
+.timeline{border-left:4px solid var(--ink);margin-left:10px;padding-left:26px}
+.timeline article{position:relative;margin-bottom:26px}
+.timeline article::before{content:"";position:absolute;left:-39px;top:6px;width:18px;height:18px;border-radius:50%;background:var(--orange);border:3px solid var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none;margin:0}
+.chips li{padding:4px 14px;border:3px solid var(--ink);border-radius:99px;background:var(--card);font-weight:700}
+.medal{display:flex;gap:16px;align-items:center}
+.medal i{font-style:normal;font-size:2.6rem}
+.project{display:grid;grid-template-columns:300px 1fr;gap:24px;margin-bottom:28px}
+.project img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;border:3px solid var(--ink);display:block}
+.note{color:var(--muted);font-size:.95rem}
+#game{width:100%;height:auto;background:#fff;border:3px solid var(--ink);border-radius:16px;box-shadow:6px 6px 0 var(--ink);cursor:pointer;touch-action:manipulation;display:block}
+.hud{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:18px 0;font-weight:700}
+#card{min-height:130px}
+#chips li{background:var(--yellow);color:#1b1340}
+footer.site{border-top:3px solid var(--ink);background:var(--card);padding:22px 0;color:var(--muted)}
 footer.site .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-@media(max-width:640px){.hero,.project{grid-template-columns:1fr}.hero img{width:150px;height:150px}}
-@media(prefers-reduced-motion:reduce){.bar>div{transition:none}}
+@media(max-width:700px){.hero,.project{grid-template-columns:1fr}.hero img{width:180px;height:180px}}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}}
