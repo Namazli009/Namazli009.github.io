@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bug Dash | Jabrayil Namazli</title>
+<meta name="description" content="A small game that tells Jabrayil's story.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site" id="site-header"></header>
+<main><div class="wrap">
+<h1>Bug Dash</h1>
+<p class="lead">Jump over the bugs and collect all 8 tokens to unlock my story. Space, Up arrow, click or tap to jump.</p>
+<canvas id="game" width="800" height="280" role="img" aria-label="Side-scrolling game: jump over bugs and collect tokens"></canvas>
+<div class="hud"><span>Chapters: <span id="prog">0/8</span></span><span>Wrong answers: <span id="wrong">0</span></span></div>
+<section class="box" id="card" aria-live="polite"></section>
+<h2 style="margin-top:32px">Unlocked</h2>
+<ul class="chips" id="chips"></ul>
+
+</div></main>
+<footer class="site" id="site-footer"></footer>
+<script src="js/layout.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
